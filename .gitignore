@@ -1,0 +1,23 @@
+# Claude Code / Claude-related
+.claude/
+.claude.json
+.claude-*/
+CLAUDE.md
+**/.claude/
+**/CLAUDE.md
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
